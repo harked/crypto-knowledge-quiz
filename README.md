@@ -1,5 +1,7 @@
 # Crypto Knowledge Quiz
 
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/5a6da753-819b-4de3-b381-6c151f8e6923" />
+
 This contains everything you need to run your app locally.
 
 ## Run Locally
